@@ -1,0 +1,28 @@
+.fixture-meta { flex-wrap: wrap; row-gap: var(--space-1); }
+.fixture-actions .remove-trigger:hover,
+.fixture-actions .remove-trigger:focus-visible { color: var(--color-red); border-color: var(--color-red); }
+.remove-dialog {
+  inset: 0; width: min(400px, calc(100% - 32px)); max-height: calc(100dvh - 32px);
+  margin: auto; padding: var(--space-5); overflow: auto; color: var(--color-text);
+  border: 1px solid var(--color-line); border-radius: var(--radius); background: var(--color-surface);
+}
+.remove-dialog::backdrop { background: color-mix(in srgb, var(--color-bg) 78%, transparent); backdrop-filter: blur(3px); }
+.remove-eyebrow { display: flex; align-items: center; gap: var(--space-2); color: var(--color-red); font-size: 12px; }
+.remove-dialog h2 { margin-block: var(--space-3); }
+.remove-game { margin-block: var(--space-4); padding: var(--space-4); border: 1px solid var(--color-line);
+  border-radius: var(--small-radius); background: var(--color-inset); }
+.remove-meta { display: flex; justify-content: space-between; font-size: 12px; color: var(--color-muted);
+  padding-bottom: var(--space-2); border-bottom: 1px solid var(--color-line); }
+.remove-team { display: flex; align-items: baseline; gap: var(--space-2); margin-top: var(--space-2); }
+.remove-team small, .remove-result { color: var(--color-muted); font-size: 11px; }
+.remove-team span { overflow-wrap: anywhere; }
+.remove-team strong { margin-left: auto; font-variant-numeric: tabular-nums; }
+.remove-result { display: block; margin-top: var(--space-2); }
+.remove-dialog p { color: var(--color-muted); font-size: var(--text-sm); line-height: 1.7; }
+.remove-dialog .remove-error { margin-top: var(--space-2); color: var(--color-red); }
+.remove-actions { display: grid; grid-template-columns: 1fr 1.4fr; gap: var(--space-2); margin-top: var(--space-5); }
+.remove-actions button { display: flex; justify-content: center; align-items: center; gap: var(--space-2);
+  min-height: 42px; border-radius: var(--small-radius); border: 1px solid var(--color-line);
+  color: var(--color-text); background: var(--color-panel); font-size: var(--text-sm); font-weight: 650; }
+.remove-actions button:hover:not(:disabled) { border-color: var(--color-muted); }
+.remove-actions .remove-confirm { background: var(--color-red); color: var(--color-bg); border-color: transparent; }

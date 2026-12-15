@@ -1,0 +1,457 @@
+{
+  "source": "https://sparkling-monstera-4a062f.netlify.app/",
+  "captured_at": "2026-12-14T07:21:52.798078+00:00",
+  "members": [
+    {
+      "id": "bfef7a11-b3f6-4300-8a74-d2cf4bd1ef45",
+      "display_name": "김동하",
+      "is_active": true
+    },
+    {
+      "id": "d2d3c247-af5a-447b-bf14-8e2a01cb54bc",
+      "display_name": "김순성",
+      "is_active": true
+    },
+    {
+      "id": "a87565f2-626c-40eb-b3f2-3a2be978dc9d",
+      "display_name": "김우건",
+      "is_active": true
+    },
+    {
+      "id": "720c6884-cd98-4ed0-869a-f594810e326f",
+      "display_name": "배윤남",
+      "is_active": true
+    },
+    {
+      "id": "7d8e065e-1fd5-4368-9208-3bcb5d571115",
+      "display_name": "이재갑",
+      "is_active": true
+    },
+    {
+      "id": "01b94d6a-e2ff-4751-b257-7540f86cba1a",
+      "display_name": "정재웅",
+      "is_active": true
+    },
+    {
+      "id": "45c46215-ecd1-4e13-947c-ad7afe6b8a09",
+      "display_name": "정재철",
+      "is_active": true
+    },
+    {
+      "id": "6d347f89-806c-453e-85ac-09e72c368651",
+      "display_name": "황길주",
+      "is_active": true
+    }
+  ],
+  "matches": [
+    {
+      "id": 32,
+      "played_on": "2026-12-12",
+      "team_a_player_1": "01b94d6a-e2ff-4751-b257-7540f86cba1a",
+      "team_a_player_2": "bfef7a11-b3f6-4300-8a74-d2cf4bd1ef45",
+      "team_b_player_1": "7d8e065e-1fd5-4368-9208-3bcb5d571115",
+      "team_b_player_2": "a87565f2-626c-40eb-b3f2-3a2be978dc9d",
+      "team_a_games": 5,
+      "team_b_games": 0,
+      "created_at": "2026-12-11T15:19:42.199193+00:00"
+    },
+    {
+      "id": 31,
+      "played_on": "2026-12-12",
+      "team_a_player_1": "7d8e065e-1fd5-4368-9208-3bcb5d571115",
+      "team_a_player_2": "bfef7a11-b3f6-4300-8a74-d2cf4bd1ef45",
+      "team_b_player_1": "a87565f2-626c-40eb-b3f2-3a2be978dc9d",
+      "team_b_player_2": "45c46215-ecd1-4e13-947c-ad7afe6b8a09",
+      "team_a_games": 5,
+      "team_b_games": 2,
+      "created_at": "2026-12-11T15:19:18.593562+00:00"
+    },
+    {
+      "id": 30,
+      "played_on": "2026-12-12",
+      "team_a_player_1": "45c46215-ecd1-4e13-947c-ad7afe6b8a09",
+      "team_a_player_2": "01b94d6a-e2ff-4751-b257-7540f86cba1a",
+      "team_b_player_1": "bfef7a11-b3f6-4300-8a74-d2cf4bd1ef45",
+      "team_b_player_2": "a87565f2-626c-40eb-b3f2-3a2be978dc9d",
+      "team_a_games": 5,
+      "team_b_games": 2,
+      "created_at": "2026-12-11T15:11:07.21263+00:00"
+    },
+    {
+      "id": 29,
+      "played_on": "2026-12-11",
+      "team_a_player_1": "bfef7a11-b3f6-4300-8a74-d2cf4bd1ef45",
+      "team_a_player_2": "7d8e065e-1fd5-4368-9208-3bcb5d571115",
+      "team_b_player_1": "45c46215-ecd1-4e13-947c-ad7afe6b8a09",
+      "team_b_player_2": "01b94d6a-e2ff-4751-b257-7540f86cba1a",
+      "team_a_games": 5,
+      "team_b_games": 1,
+      "created_at": "2026-12-11T14:13:13.787372+00:00"
+    },
+    {
+      "id": 28,
+      "played_on": "2026-12-11",
+      "team_a_player_1": "a87565f2-626c-40eb-b3f2-3a2be978dc9d",
+      "team_a_player_2": "bfef7a11-b3f6-4300-8a74-d2cf4bd1ef45",
+      "team_b_player_1": "7d8e065e-1fd5-4368-9208-3bcb5d571115",
+      "team_b_player_2": "01b94d6a-e2ff-4751-b257-7540f86cba1a",
+      "team_a_games": 3,
+      "team_b_games": 5,
+      "created_at": "2026-12-11T13:56:59.19864+00:00"
+    },
+    {
+      "id": 27,
+      "played_on": "2026-12-11",
+      "team_a_player_1": "7d8e065e-1fd5-4368-9208-3bcb5d571115",
+      "team_a_player_2": "45c46215-ecd1-4e13-947c-ad7afe6b8a09",
+      "team_b_player_1": "01b94d6a-e2ff-4751-b257-7540f86cba1a",
+      "team_b_player_2": "a87565f2-626c-40eb-b3f2-3a2be978dc9d",
+      "team_a_games": 4,
+      "team_b_games": 4,
+      "created_at": "2026-12-11T13:34:15.682945+00:00"
+    },
+    {
+      "id": 26,
+      "played_on": "2026-12-04",
+      "team_a_player_1": "720c6884-cd98-4ed0-869a-f594810e326f",
+      "team_a_player_2": "bfef7a11-b3f6-4300-8a74-d2cf4bd1ef45",
+      "team_b_player_1": "7d8e065e-1fd5-4368-9208-3bcb5d571115",
+      "team_b_player_2": "01b94d6a-e2ff-4751-b257-7540f86cba1a",
+      "team_a_games": 4,
+      "team_b_games": 1,
+      "created_at": "2026-12-04T15:00:24.2144+00:00"
+    },
+    {
+      "id": 25,
+      "played_on": "2026-12-04",
+      "team_a_player_1": "bfef7a11-b3f6-4300-8a74-d2cf4bd1ef45",
+      "team_a_player_2": "720c6884-cd98-4ed0-869a-f594810e326f",
+      "team_b_player_1": "7d8e065e-1fd5-4368-9208-3bcb5d571115",
+      "team_b_player_2": "01b94d6a-e2ff-4751-b257-7540f86cba1a",
+      "team_a_games": 6,
+      "team_b_games": 2,
+      "created_at": "2026-12-04T14:49:09.122089+00:00"
+    },
+    {
+      "id": 24,
+      "played_on": "2026-12-04",
+      "team_a_player_1": "bfef7a11-b3f6-4300-8a74-d2cf4bd1ef45",
+      "team_a_player_2": "7d8e065e-1fd5-4368-9208-3bcb5d571115",
+      "team_b_player_1": "01b94d6a-e2ff-4751-b257-7540f86cba1a",
+      "team_b_player_2": "720c6884-cd98-4ed0-869a-f594810e326f",
+      "team_a_games": 2,
+      "team_b_games": 6,
+      "created_at": "2026-12-04T14:25:56.681994+00:00"
+    },
+    {
+      "id": 23,
+      "played_on": "2026-12-04",
+      "team_a_player_1": "7d8e065e-1fd5-4368-9208-3bcb5d571115",
+      "team_a_player_2": "720c6884-cd98-4ed0-869a-f594810e326f",
+      "team_b_player_1": "01b94d6a-e2ff-4751-b257-7540f86cba1a",
+      "team_b_player_2": "bfef7a11-b3f6-4300-8a74-d2cf4bd1ef45",
+      "team_a_games": 5,
+      "team_b_games": 5,
+      "created_at": "2026-12-04T14:02:52.865074+00:00"
+    },
+    {
+      "id": 22,
+      "played_on": "2026-12-04",
+      "team_a_player_1": "bfef7a11-b3f6-4300-8a74-d2cf4bd1ef45",
+      "team_a_player_2": "720c6884-cd98-4ed0-869a-f594810e326f",
+      "team_b_player_1": "7d8e065e-1fd5-4368-9208-3bcb5d571115",
+      "team_b_player_2": "01b94d6a-e2ff-4751-b257-7540f86cba1a",
+      "team_a_games": 6,
+      "team_b_games": 3,
+      "created_at": "2026-12-04T13:36:21.850728+00:00"
+    },
+    {
+      "id": 21,
+      "played_on": "2026-11-20",
+      "team_a_player_1": "a87565f2-626c-40eb-b3f2-3a2be978dc9d",
+      "team_a_player_2": "bfef7a11-b3f6-4300-8a74-d2cf4bd1ef45",
+      "team_b_player_1": "01b94d6a-e2ff-4751-b257-7540f86cba1a",
+      "team_b_player_2": "720c6884-cd98-4ed0-869a-f594810e326f",
+      "team_a_games": 1,
+      "team_b_games": 6,
+      "created_at": "2026-11-20T15:34:58.976179+00:00"
+    },
+    {
+      "id": 20,
+      "played_on": "2026-11-20",
+      "team_a_player_1": "720c6884-cd98-4ed0-869a-f594810e326f",
+      "team_a_player_2": "01b94d6a-e2ff-4751-b257-7540f86cba1a",
+      "team_b_player_1": "bfef7a11-b3f6-4300-8a74-d2cf4bd1ef45",
+      "team_b_player_2": "a87565f2-626c-40eb-b3f2-3a2be978dc9d",
+      "team_a_games": 6,
+      "team_b_games": 1,
+      "created_at": "2026-11-20T14:55:01.403664+00:00"
+    },
+    {
+      "id": 19,
+      "played_on": "2026-11-20",
+      "team_a_player_1": "bfef7a11-b3f6-4300-8a74-d2cf4bd1ef45",
+      "team_a_player_2": "720c6884-cd98-4ed0-869a-f594810e326f",
+      "team_b_player_1": "a87565f2-626c-40eb-b3f2-3a2be978dc9d",
+      "team_b_player_2": "6d347f89-806c-453e-85ac-09e72c368651",
+      "team_a_games": 5,
+      "team_b_games": 2,
+      "created_at": "2026-11-20T14:30:48.390021+00:00"
+    },
+    {
+      "id": 18,
+      "played_on": "2026-11-20",
+      "team_a_player_1": "720c6884-cd98-4ed0-869a-f594810e326f",
+      "team_a_player_2": "a87565f2-626c-40eb-b3f2-3a2be978dc9d",
+      "team_b_player_1": "01b94d6a-e2ff-4751-b257-7540f86cba1a",
+      "team_b_player_2": "bfef7a11-b3f6-4300-8a74-d2cf4bd1ef45",
+      "team_a_games": 3,
+      "team_b_games": 5,
+      "created_at": "2026-11-20T14:13:43.895597+00:00"
+    },
+    {
+      "id": 17,
+      "played_on": "2026-11-20",
+      "team_a_player_1": "6d347f89-806c-453e-85ac-09e72c368651",
+      "team_a_player_2": "bfef7a11-b3f6-4300-8a74-d2cf4bd1ef45",
+      "team_b_player_1": "01b94d6a-e2ff-4751-b257-7540f86cba1a",
+      "team_b_player_2": "a87565f2-626c-40eb-b3f2-3a2be978dc9d",
+      "team_a_games": 5,
+      "team_b_games": 0,
+      "created_at": "2026-11-20T13:52:21.44795+00:00"
+    },
+    {
+      "id": 16,
+      "played_on": "2026-11-20",
+      "team_a_player_1": "6d347f89-806c-453e-85ac-09e72c368651",
+      "team_a_player_2": "a87565f2-626c-40eb-b3f2-3a2be978dc9d",
+      "team_b_player_1": "720c6884-cd98-4ed0-869a-f594810e326f",
+      "team_b_player_2": "01b94d6a-e2ff-4751-b257-7540f86cba1a",
+      "team_a_games": 2,
+      "team_b_games": 5,
+      "created_at": "2026-11-20T13:39:53.615789+00:00"
+    },
+    {
+      "id": 15,
+      "played_on": "2026-11-20",
+      "team_a_player_1": "bfef7a11-b3f6-4300-8a74-d2cf4bd1ef45",
+      "team_a_player_2": "01b94d6a-e2ff-4751-b257-7540f86cba1a",
+      "team_b_player_1": "720c6884-cd98-4ed0-869a-f594810e326f",
+      "team_b_player_2": "6d347f89-806c-453e-85ac-09e72c368651",
+      "team_a_games": 1,
+      "team_b_games": 5,
+      "created_at": "2026-11-20T13:20:29.823955+00:00"
+    },
+    {
+      "id": 14,
+      "played_on": "2026-11-13",
+      "team_a_player_1": "720c6884-cd98-4ed0-869a-f594810e326f",
+      "team_a_player_2": "a87565f2-626c-40eb-b3f2-3a2be978dc9d",
+      "team_b_player_1": "bfef7a11-b3f6-4300-8a74-d2cf4bd1ef45",
+      "team_b_player_2": "01b94d6a-e2ff-4751-b257-7540f86cba1a",
+      "team_a_games": 6,
+      "team_b_games": 2,
+      "created_at": "2026-11-13T14:56:47.90385+00:00"
+    },
+    {
+      "id": 13,
+      "played_on": "2026-11-13",
+      "team_a_player_1": "01b94d6a-e2ff-4751-b257-7540f86cba1a",
+      "team_a_player_2": "bfef7a11-b3f6-4300-8a74-d2cf4bd1ef45",
+      "team_b_player_1": "a87565f2-626c-40eb-b3f2-3a2be978dc9d",
+      "team_b_player_2": "720c6884-cd98-4ed0-869a-f594810e326f",
+      "team_a_games": 6,
+      "team_b_games": 4,
+      "created_at": "2026-11-13T14:35:38.151735+00:00"
+    },
+    {
+      "id": 12,
+      "played_on": "2026-11-13",
+      "team_a_player_1": "01b94d6a-e2ff-4751-b257-7540f86cba1a",
+      "team_a_player_2": "720c6884-cd98-4ed0-869a-f594810e326f",
+      "team_b_player_1": "bfef7a11-b3f6-4300-8a74-d2cf4bd1ef45",
+      "team_b_player_2": "a87565f2-626c-40eb-b3f2-3a2be978dc9d",
+      "team_a_games": 6,
+      "team_b_games": 2,
+      "created_at": "2026-11-13T14:08:00.849472+00:00"
+    },
+    {
+      "id": 11,
+      "played_on": "2026-11-13",
+      "team_a_player_1": "720c6884-cd98-4ed0-869a-f594810e326f",
+      "team_a_player_2": "bfef7a11-b3f6-4300-8a74-d2cf4bd1ef45",
+      "team_b_player_1": "a87565f2-626c-40eb-b3f2-3a2be978dc9d",
+      "team_b_player_2": "01b94d6a-e2ff-4751-b257-7540f86cba1a",
+      "team_a_games": 6,
+      "team_b_games": 4,
+      "created_at": "2026-11-13T13:45:34.340786+00:00"
+    },
+    {
+      "id": 10,
+      "played_on": "2026-11-06",
+      "team_a_player_1": "01b94d6a-e2ff-4751-b257-7540f86cba1a",
+      "team_a_player_2": "720c6884-cd98-4ed0-869a-f594810e326f",
+      "team_b_player_1": "6d347f89-806c-453e-85ac-09e72c368651",
+      "team_b_player_2": "bfef7a11-b3f6-4300-8a74-d2cf4bd1ef45",
+      "team_a_games": 2,
+      "team_b_games": 6,
+      "created_at": "2026-11-06T14:58:24.732315+00:00"
+    },
+    {
+      "id": 9,
+      "played_on": "2026-11-06",
+      "team_a_player_1": "720c6884-cd98-4ed0-869a-f594810e326f",
+      "team_a_player_2": "a87565f2-626c-40eb-b3f2-3a2be978dc9d",
+      "team_b_player_1": "bfef7a11-b3f6-4300-8a74-d2cf4bd1ef45",
+      "team_b_player_2": "01b94d6a-e2ff-4751-b257-7540f86cba1a",
+      "team_a_games": 4,
+      "team_b_games": 1,
+      "created_at": "2026-11-06T14:40:33.776658+00:00"
+    },
+    {
+      "id": 8,
+      "played_on": "2026-11-06",
+      "team_a_player_1": "a87565f2-626c-40eb-b3f2-3a2be978dc9d",
+      "team_a_player_2": "bfef7a11-b3f6-4300-8a74-d2cf4bd1ef45",
+      "team_b_player_1": "720c6884-cd98-4ed0-869a-f594810e326f",
+      "team_b_player_2": "6d347f89-806c-453e-85ac-09e72c368651",
+      "team_a_games": 2,
+      "team_b_games": 4,
+      "created_at": "2026-11-06T14:26:03.124706+00:00"
+    },
+    {
+      "id": 7,
+      "played_on": "2026-11-06",
+      "team_a_player_1": "bfef7a11-b3f6-4300-8a74-d2cf4bd1ef45",
+      "team_a_player_2": "720c6884-cd98-4ed0-869a-f594810e326f",
+      "team_b_player_1": "01b94d6a-e2ff-4751-b257-7540f86cba1a",
+      "team_b_player_2": "6d347f89-806c-453e-85ac-09e72c368651",
+      "team_a_games": 3,
+      "team_b_games": 3,
+      "created_at": "2026-11-06T14:11:30.787371+00:00"
+    },
+    {
+      "id": 6,
+      "played_on": "2026-11-06",
+      "team_a_player_1": "720c6884-cd98-4ed0-869a-f594810e326f",
+      "team_a_player_2": "01b94d6a-e2ff-4751-b257-7540f86cba1a",
+      "team_b_player_1": "a87565f2-626c-40eb-b3f2-3a2be978dc9d",
+      "team_b_player_2": "6d347f89-806c-453e-85ac-09e72c368651",
+      "team_a_games": 1,
+      "team_b_games": 4,
+      "created_at": "2026-11-06T13:55:53.248173+00:00"
+    },
+    {
+      "id": 5,
+      "played_on": "2026-11-06",
+      "team_a_player_1": "bfef7a11-b3f6-4300-8a74-d2cf4bd1ef45",
+      "team_a_player_2": "6d347f89-806c-453e-85ac-09e72c368651",
+      "team_b_player_1": "a87565f2-626c-40eb-b3f2-3a2be978dc9d",
+      "team_b_player_2": "01b94d6a-e2ff-4751-b257-7540f86cba1a",
+      "team_a_games": 2,
+      "team_b_games": 4,
+      "created_at": "2026-11-06T13:39:59.051522+00:00"
+    },
+    {
+      "id": 4,
+      "played_on": "2026-11-06",
+      "team_a_player_1": "bfef7a11-b3f6-4300-8a74-d2cf4bd1ef45",
+      "team_a_player_2": "01b94d6a-e2ff-4751-b257-7540f86cba1a",
+      "team_b_player_1": "720c6884-cd98-4ed0-869a-f594810e326f",
+      "team_b_player_2": "a87565f2-626c-40eb-b3f2-3a2be978dc9d",
+      "team_a_games": 3,
+      "team_b_games": 3,
+      "created_at": "2026-11-06T13:23:41.317968+00:00"
+    }
+  ],
+  "leaderboard": [
+    {
+      "member_id": "720c6884-cd98-4ed0-869a-f594810e326f",
+      "display_name": "배윤남",
+      "matches_played": 21,
+      "wins": 14,
+      "draws": 3,
+      "losses": 4,
+      "rating_points": 45,
+      "win_rate": 0.7380952380952381,
+      "game_difference": 38
+    },
+    {
+      "member_id": "bfef7a11-b3f6-4300-8a74-d2cf4bd1ef45",
+      "display_name": "김동하",
+      "matches_played": 26,
+      "wins": 12,
+      "draws": 3,
+      "losses": 11,
+      "rating_points": 39,
+      "win_rate": 0.5192307692307693,
+      "game_difference": 2
+    },
+    {
+      "member_id": "01b94d6a-e2ff-4751-b257-7540f86cba1a",
+      "display_name": "정재웅",
+      "matches_played": 26,
+      "wins": 11,
+      "draws": 4,
+      "losses": 11,
+      "rating_points": 37,
+      "win_rate": 0.5,
+      "game_difference": -2
+    },
+    {
+      "member_id": "6d347f89-806c-453e-85ac-09e72c368651",
+      "display_name": "황길주",
+      "matches_played": 9,
+      "wins": 5,
+      "draws": 1,
+      "losses": 3,
+      "rating_points": 16,
+      "win_rate": 0.6111111111111112,
+      "game_difference": 10
+    },
+    {
+      "member_id": "a87565f2-626c-40eb-b3f2-3a2be978dc9d",
+      "display_name": "김우건",
+      "matches_played": 20,
+      "wins": 4,
+      "draws": 2,
+      "losses": 14,
+      "rating_points": 14,
+      "win_rate": 0.25,
+      "game_difference": -34
+    },
+    {
+      "member_id": "7d8e065e-1fd5-4368-9208-3bcb5d571115",
+      "display_name": "이재갑",
+      "matches_played": 10,
+      "wins": 3,
+      "draws": 2,
+      "losses": 5,
+      "rating_points": 11,
+      "win_rate": 0.4,
+      "game_difference": -10
+    },
+    {
+      "member_id": "45c46215-ecd1-4e13-947c-ad7afe6b8a09",
+      "display_name": "정재철",
+      "matches_played": 4,
+      "wins": 1,
+      "draws": 1,
+      "losses": 2,
+      "rating_points": 4,
+      "win_rate": 0.375,
+      "game_difference": -4
+    },
+    {
+      "member_id": "d2d3c247-af5a-447b-bf14-8e2a01cb54bc",
+      "display_name": "김순성",
+      "matches_played": 0,
+      "wins": 0,
+      "draws": 0,
+      "losses": 0,
+      "rating_points": 0,
+      "win_rate": 0,
+      "game_difference": 0
+    }
+  ]
+}

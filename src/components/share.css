@@ -1,0 +1,49 @@
+.header-share {
+  display: inline-flex; align-items: center; justify-content: center; gap: 7px; white-space: nowrap;
+  padding: 8px 12px; color: var(--color-primary); background: var(--color-panel);
+  border: 1px solid var(--color-line); border-radius: var(--small-radius); font-size: 12px; font-weight: 650;
+}
+.header-share:hover { border-color: var(--color-primary); background: var(--color-inset); }
+.share-dialog {
+  inset: 0; margin: auto; padding: clamp(20px, 4vw, 28px); width: min(420px, calc(100% - 32px));
+  max-height: calc(100dvh - 32px); overflow-y: auto; border: 1px solid var(--color-line);
+  border-radius: var(--radius); background: var(--color-surface); color: var(--color-text);
+  box-shadow: 0 16px 64px color-mix(in srgb, var(--color-bg) 75%, transparent);
+}
+.share-dialog::backdrop { background: color-mix(in srgb, var(--color-bg) 78%, transparent); backdrop-filter: blur(3px); }
+.share-heading, .share-kicker { display: flex; align-items: center; }
+.share-heading { justify-content: space-between; margin-bottom: var(--space-3); }
+.share-kicker { gap: 8px; font: 700 10px/1.2 Arial,sans-serif; letter-spacing: .11em; color: var(--color-primary); }
+.share-kicker i { width: 1px; height: 9px; background: var(--color-dim); }
+.share-close { width: 32px; height: 32px; border-radius: var(--small-radius); color: var(--color-muted); background: none; }
+.share-close:hover { color: var(--color-text); background: var(--color-panel); }
+.share-dialog h2 { font-size: var(--text-xl); }
+.share-intro, .share-access, .share-note, .share-feedback { font-size: var(--text-sm); line-height: 1.6; }
+.share-intro { margin-top: var(--space-1); color: var(--color-muted); }
+.share-destination {
+  display: flex; align-items: center; gap: var(--space-4); margin: var(--space-5) 0 var(--space-3);
+  padding: var(--space-4); border: 1px solid var(--color-line); border-radius: var(--small-radius);
+  background: color-mix(in srgb, var(--color-primary) 5%, var(--color-inset));
+}
+.share-destination svg { color: var(--color-primary); }
+.share-destination span { font-size: 11px; color: var(--color-muted); }
+.share-destination strong { display: block; margin-top: var(--space-1); font-size: var(--text-base); }
+.share-access { display: flex; align-items: flex-start; gap: var(--space-2); color: var(--color-muted); }
+.share-access svg { margin-top: 3px; }
+.share-url-label { display: block; margin: var(--space-5) 0 var(--space-2); font-size: var(--text-sm); font-weight: 650; }
+.share-url {
+  width: 100%; padding: 11px 12px; border-radius: var(--small-radius); border: 1px solid var(--color-line);
+  background: var(--color-inset); font-size: var(--text-sm); text-align: left;
+}
+.share-note { margin-top: var(--space-2); color: var(--color-orange); font-size: 12px; }
+.share-copy { width: 100%; margin-top: var(--space-4); }
+.share-feedback:not(:empty) { margin-top: var(--space-2); color: var(--color-primary); text-align: center; }
+@media (min-width: 640px) and (max-width: 830px) {
+  .site-header .header-inner { gap: 20px; }
+  .site-header .main-nav, .site-header .header-end { gap: 12px; }
+  .site-header .main-nav button { gap: 5px; font-size: 13px; }
+}
+@media (max-width: 639px) {
+  .site-header .header-end { gap: 10px; }
+  .header-share { padding: 8px 10px; }
+}

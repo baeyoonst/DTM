@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: dtm-tennis-club
+    runtime: docker
+    plan: starter
+    region: singapore
+    numInstances: 1
+    healthCheckPath: /api/health
+    autoDeployTrigger: commit
+    disk:
+      name: dtm-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: DTM_DB_PATH
+        value: /var/data/app.db
